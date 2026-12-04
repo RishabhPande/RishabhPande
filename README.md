@@ -148,6 +148,8 @@ Op-eds and letters on what fraud software does to the people it gets wrong.
 
 Quoted as an expert in [Incident Response Plan for Cyber Attack: 25 Experts Share Steps](https://graylinepost.com/article/incident-response-plan-for-cyber-attack/) - Grayline Post, Nov 2026
 
+Interview: [Unite.ai Interview Series, Dec 2026](https://www.unite.ai/rishabh-pande-senior-director-of-data-science-at-socure-interview-series/)
+
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/rishabhpande/)
