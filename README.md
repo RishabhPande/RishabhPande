@@ -60,15 +60,15 @@ The eight I spend the most time on.
 
 <p align="center"><a href="https://github.com/RishabhPande/stream-fraud"><img src="https://raw.githubusercontent.com/RishabhPande/stream-fraud/main/docs/drift_replay.png" alt="Drift replay: rolling score, PSI and KS statistics, and alarm delays over 20 seeds" width="100%"></a><br><sub><b><a href="https://github.com/RishabhPande/stream-fraud">stream-fraud</a></b>: Drift replay over 20 seeds. PSI alarmed earlier than a KS test here, and neither is false-alarm free. Synthetic data.</sub></p>
 
-## This week in the lab: November 20, 2026
+## This week in the lab: December 4, 2026
 
-[fraud-eval](https://github.com/RishabhPande/fraud-eval/pull/3) now reports caught detector exceptions beside its metrics. A failed call can still count as a true negative under the existing fallback policy; the error count makes that visible. Exception text stays out of the results.
+[watchlist-diff](https://github.com/RishabhPande/watchlist-diff/pull/14) now checks its 74 regression cases for structure, and each case's change file has to cite the case's own source URL. All 74 pass, with 29 tests. It is a structure check only: no name matcher runs and nothing says how a screening system would score.
 
-[Feature Contracts](https://github.com/RishabhPande/feature-contracts/pull/6) keeps positive-infinite evidence in its top-feature explanations instead of dropping the feature that broke the contract. Detection flags and calibration are unchanged.
+[watchlist-diff](https://github.com/RishabhPande/watchlist-diff/pull/13) also gained an SDN snapshot name lookup for its fixture parties. It is informational only.
 
-[agentstats](https://github.com/RishabhPande/agentstats/pull/10) counts leaderboard pair flips one sampled leaderboard at a time, cutting temporary pair-array allocation. Same statistics and tie handling; pair comparisons still grow quadratically.
+[agentrisk](https://github.com/RishabhPande/agentrisk/pull/13) picks its browser from PW_CHROMIUM_PATH and no longer launches one on import. I ran it against a real Playwright Chromium. [An earlier PR](https://github.com/RishabhPande/agentrisk/pull/12) bumped numpy, pandas and playwright together.
 
-I also fixed [Tiny ML Lab](https://github.com/RishabhPande/tiny-ml-lab/pull/6)'s spectral-clustering failure demo. It now checks the erased graph, not an arbitrary bad accuracy from a degenerate eigenspace. The clustering algorithm and learner workbook are unchanged. All 116 tests pass.
+[aml-sanctions-ml](https://github.com/RishabhPande/aml-sanctions-ml) added three reference entries: the EU AMLA common format for suspicion reports, its risk-assessment and monitoring guidelines, and a study of label latency. Research reference, not compliance advice.
 
 ## Fork this if
 
