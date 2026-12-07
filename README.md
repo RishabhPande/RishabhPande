@@ -145,6 +145,7 @@ Op-eds and letters on what fraud software does to the people it gets wrong.
 - [The Fraud Ring Hiding in Plain Sight: Why Blocking Individual Accounts Is No Longer Enough](https://cyberdefensemagazine.com/newsletters/december-2026/index.html#p=281) - Cyber Defense Magazine, Dec 2026, page 281
 - [NJ holiday shoppers are paying for faulty AI fraud checks](https://www.northjersey.com/story/opinion/2026/11/24/nj-consumers-need-protections-faulty-artificial-intelligence-opinion/92849919007/) - The Record / USA TODAY Network, Nov 2026
 - [Credit Unions Feel Fraud First](https://cutimes.com/2026/11/30/credit-unions-feel-fraud-first/) - Credit Union Times, Nov 2026
+- [Coordinated Abuse Across Cloud-Native Services: Why Per-Service Signals Miss the Attack](https://cloudnativenow.com/contributed-content/coordinated-abuse-across-cloud-native-services-why-per-service-signals-miss-the-attack/) - CloudNativeNow, Nov 2026
 - [AI is harming Jersey Shore tourism](https://pressofatlanticcity.com/opinion/letters/article_ad7f0313-0c6e-46da-aca6-022ac713304b.html) - Press of Atlantic City, Oct 2026
 
 Quoted as an expert in [Incident Response Plan for Cyber Attack: 25 Experts Share Steps](https://graylinepost.com/article/incident-response-plan-for-cyber-attack/) - Grayline Post, Nov 2026
