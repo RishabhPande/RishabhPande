@@ -149,6 +149,7 @@ Op-eds and letters on what fraud software does to the people it gets wrong.
 
 Quoted as an expert in [Incident Response Plan for Cyber Attack: 25 Experts Share Steps](https://graylinepost.com/article/incident-response-plan-for-cyber-attack/) - Grayline Post, Nov 2026
 Quoted as an expert in [Expert Predictions for Cybersecurity in 2027, Part 2](https://techround.co.uk/cybersecurity/expert-predictions-for-cybersecurity-in-2027-part-2/) - TechRound, Dec 2026
+Quoted as an expert in [Bitcoin ATM Scams and Fees: 7 Experts on the Trap Buyers Miss](https://usacryptoreports.com/bitcoin-atm-scams-fees-experts/) - USA Crypto Reports, Dec 2026
 
 Interview: [Unite.ai Interview Series, Dec 2026](https://www.unite.ai/rishabh-pande-ml-and-ai-researcher-interview-series/)
 
