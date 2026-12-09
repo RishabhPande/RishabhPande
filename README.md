@@ -141,6 +141,7 @@ Presented as separate projects; no integrated pipeline is claimed here.
 
 Op-eds and letters on what fraud software does to the people it gets wrong.
 
+- [When Fraud Detection Gets It Wrong, Customers Shouldn't Have to Disappear](https://aijourn.com/when-fraud-detection-gets-it-wrong-customers-shouldnt-have-to-disappear/) - The AI Journal, Dec 2026
 - [The Fraud Ring Hiding in Plain Sight: Why Blocking Individual Accounts Is No Longer Enough](https://cyberdefensemagazine.com/newsletters/december-2026/index.html#p=281) - Cyber Defense Magazine, Dec 2026, page 281
 - [NJ holiday shoppers are paying for faulty AI fraud checks](https://www.northjersey.com/story/opinion/2026/11/24/nj-consumers-need-protections-faulty-artificial-intelligence-opinion/92849919007/) - The Record / USA TODAY Network, Nov 2026
 - [Credit Unions Feel Fraud First](https://cutimes.com/2026/11/30/credit-unions-feel-fraud-first/) - Credit Union Times, Nov 2026
