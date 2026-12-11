@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">One question, three projects</title>
+  <desc id="d">When an AI agent acts for a person, how do you tell it from fraud without blocking it? agentrisk measures how often fraud models fail legitimate agents, know-your-agent verifies who authorized an agent and what it may do, and fraud-eval tests any fraud detector with cost in mind.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5FA3B8"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="260" rx="14" fill="#0D1B24"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif">
+    <text x="640" y="44" text-anchor="middle" font-size="21" fill="#CFE6EE">When an AI agent acts for a person, how do you tell it from fraud without blocking it?</text>
+
+    <g>
+      <rect x="60" y="76" width="330" height="150" rx="12" fill="#13303D" stroke="#2C9DB5" stroke-width="1.5"/>
+      <text x="84" y="110" font-size="15" font-weight="700" fill="#F2A541" letter-spacing="1.5">1 · MEASURE</text>
+      <text x="84" y="142" font-size="26" font-weight="700" fill="#FFFFFF">agentrisk</text>
+      <text x="84" y="174" font-size="17" fill="#B8D6E0">How often do fraud models</text>
+      <text x="84" y="198" font-size="17" fill="#B8D6E0">decline legitimate agents?</text>
+    </g>
+    <line x1="398" y1="151" x2="468" y2="151" stroke="#5FA3B8" stroke-width="2.5" marker-end="url(#a)"/>
+    <g>
+      <rect x="475" y="76" width="330" height="150" rx="12" fill="#13303D" stroke="#2C9DB5" stroke-width="1.5"/>
+      <text x="499" y="110" font-size="15" font-weight="700" fill="#F2A541" letter-spacing="1.5">2 · FIX</text>
+      <text x="499" y="142" font-size="26" font-weight="700" fill="#FFFFFF">know-your-agent</text>
+      <text x="499" y="174" font-size="17" fill="#B8D6E0">Who authorized this agent,</text>
+      <text x="499" y="198" font-size="17" fill="#B8D6E0">and what may it do?</text>
+    </g>
+    <line x1="813" y1="151" x2="883" y2="151" stroke="#5FA3B8" stroke-width="2.5" marker-end="url(#a)"/>
+    <g>
+      <rect x="890" y="76" width="330" height="150" rx="12" fill="#13303D" stroke="#2C9DB5" stroke-width="1.5"/>
+      <text x="914" y="110" font-size="15" font-weight="700" fill="#F2A541" letter-spacing="1.5">3 · EVALUATE</text>
+      <text x="914" y="142" font-size="26" font-weight="700" fill="#FFFFFF">fraud-eval</text>
+      <text x="914" y="174" font-size="17" fill="#B8D6E0">Does a detector catch attacks,</text>
+      <text x="914" y="198" font-size="17" fill="#B8D6E0">and at what cost per decision?</text>
+    </g>
+  </g>
+</svg>
