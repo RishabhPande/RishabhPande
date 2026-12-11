@@ -47,7 +47,7 @@ On what fraud software does to the people it gets wrong.
 
 - [When Bots Are the Buyer: Audit Testing for AI-Assisted Payments](https://internalaudit360.com/when-bots-are-the-buyer-conducting-audit-testing-for-ai-assisted-payments/), Internal Audit 360
 - [When Fraud Detection Gets It Wrong, Customers Shouldn't Have to Disappear](https://aijourn.com/when-fraud-detection-gets-it-wrong-customers-shouldnt-have-to-disappear/), The AI Journal
-- [The Fraud Ring Hiding in Plain Sight: Why Blocking Individual Accounts Is No Longer Enough](https://cyberdefensemagazine.com/newsletters/december-2026/index.html#p=281), Cyber Defense Magazine
+- [The Fraud Ring Hiding in Plain Sight: Why Blocking Individual Accounts Is No Longer Enough](https://cyberdefensemagazine.com/newsletters/december-2026/index.html#p=281), Cyber Defense Magazine, December 2026 edition, page 281
 - [NJ holiday shoppers are paying for faulty AI fraud checks](https://www.northjersey.com/story/opinion/2026/11/24/nj-consumers-need-protections-faulty-artificial-intelligence-opinion/92849919007/), USA TODAY Network
 - [Credit Unions Feel Fraud First](https://cutimes.com/2026/11/30/credit-unions-feel-fraud-first/), Credit Union Times
 - [Coordinated Abuse Across Cloud-Native Services: Why Per-Service Signals Miss the Attack](https://cloudnativenow.com/contributed-content/coordinated-abuse-across-cloud-native-services-why-per-service-signals-miss-the-attack/), CloudNativeNow
