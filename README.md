@@ -45,6 +45,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=wt7gBXEA
 
 On what fraud software does to the people it gets wrong.
 
+- [The other side of program integrity: What is the cost of stopping the wrong payment?](https://federalnewsnetwork.com/commentary/2026/12/the-other-side-of-program-integrity-what-is-the-cost-of-stopping-the-wrong-payment/), Federal News Network
 - [How to spot medical identity fraud at the front desk before it reaches a claim](https://www.medicaleconomics.com/view/how-to-spot-medical-identity-fraud-at-the-front-desk-before-it-reaches-a-claim), Medical Economics
 - [When Bots Are the Buyer: Audit Testing for AI-Assisted Payments](https://internalaudit360.com/when-bots-are-the-buyer-conducting-audit-testing-for-ai-assisted-payments/), Internal Audit 360
 - [When Fraud Detection Gets It Wrong, Customers Shouldn't Have to Disappear](https://aijourn.com/when-fraud-detection-gets-it-wrong-customers-shouldnt-have-to-disappear/), The AI Journal
