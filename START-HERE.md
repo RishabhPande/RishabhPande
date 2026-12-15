@@ -17,7 +17,7 @@ That question runs through every repo here, in three layers.
 - **First-time visitor:** read the agentrisk headline. A standard fraud model declines 94.6 percent of legitimate agent purchases. AgentGate cuts that to 1.7 percent, and stops 92.7 percent of laundering and 70.2 percent of hijacks. Those are benchmark numbers on synthetic sessions, not production numbers.
 - **Hiring manager:** Sr. Director of Data Science at Socure, leading real-time fraud ML. The code here is the public, synthetic-data half of that work. The production half is not here, and is not claimed to be.
 - **EB1A reviewer / peer:** 44 peer reviews completed, listed on the profile README, 37 posted on Web of Science as of Dec 15, 2026, with claims in process for the rest. Appointed Dec 15, 2026 to the IEEE-USA AI and IP Ad Hoc Committee. First papers accepted Nov 19 and Nov 30, 2026 (JAMIA Correspondence and Frontiers of Computer Science Correspondence, both accepted, not yet published), and a first full journal paper accepted Dec 12, 2026 (IEEE Access, final files submitted, publication pending), more papers under peer review, with a goal of 2 journals plus 2 conferences. Preprints are on Zenodo, and are labeled as preprints, not as peer-reviewed work.
-- **Fellow ML engineer:** everything is pure Python or numpy only where stated, with tests. GNN-fraud-ring-detection has 636 tests, fraud-eval has 92, know-your-agent has 587. Start with the quickstart in each README, it runs in under a minute.
+- **Fellow ML engineer:** everything is pure Python or numpy only where stated, with tests. GNN-fraud-ring-detection has 655 tests, fraud-eval has 92, know-your-agent has 607. Start with the quickstart in each README, it runs in under a minute.
 
 ## Repo map, no overlap hidden
 
@@ -41,7 +41,7 @@ Older repos from 2018, UFC data analysis, churn, diabetes, breast cancer, and ot
 ## What is not here
 
 - No Socure production data, no real transactions, no real PII.
-- No peer-reviewed paper published yet, as of Dec 13, 2026. First acceptances landed Nov 19, 2026 (JAMIA Correspondence), Nov 30, 2026 (Frontiers of Computer Science Correspondence) and Dec 12, 2026 (IEEE Access, a first full journal paper, final files submitted Dec 12, 2026); publication is pending for all three. Preprints and submissions are labeled as such.
+- No peer-reviewed paper published yet, as of Dec 15, 2026. First acceptances landed Nov 19, 2026 (JAMIA Correspondence), Nov 30, 2026 (Frontiers of Computer Science Correspondence) and Dec 12, 2026 (IEEE Access, a first full journal paper, final files submitted Dec 12, 2026); publication is pending for all three. Preprints and submissions are labeled as such.
 - No stars bought, no followers bought, no bots. Stars are 0 on the six tracked repos as of Nov 1, 2026, except stream-fraud with 1 star. That is the honest baseline.
 
 ## Consistency
