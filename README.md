@@ -10,7 +10,7 @@ I lead data science for fraud, identity and KYC. This GitHub is where I test, in
   <a href="mailto:rish.pande@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-**Co-inventor**, [U.S. Patent No. 12,810,299](https://eureka.patsnap.com/patent/US12810299B2) (granted Nov 24, 2026) · **44 peer reviews** for IEEE Access, Pattern Recognition, Knowledge-Based Systems, Expert Systems with Applications, ACM TKDD, FAccT 2027 and WWW 2027 · **Committee member**, IEEE-USA AI and IP Ad Hoc Committee (appointed Dec 2026)
+**Co-inventor**, [U.S. Patent No. 12,810,299](https://eureka.patsnap.com/patent/US12810299B2) (granted Nov 24, 2026) · **46 peer reviews** for IEEE Access, Pattern Recognition, Knowledge-Based Systems, Expert Systems with Applications, ACM TKDD, FAccT 2027 and WWW 2027 · **Committee member**, IEEE-USA AI and IP Ad Hoc Committee (appointed Dec 2026)
 
 ## Start here
 
