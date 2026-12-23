@@ -10,7 +10,7 @@ I lead data science for fraud, identity and KYC. This GitHub is where I test, in
   <a href="mailto:rish.pande@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-**Co-inventor**, [U.S. Patent No. 12,810,299](https://eureka.patsnap.com/patent/US12810299B2) (granted Nov 24, 2026) · **50 peer reviews** for IEEE Access, Pattern Recognition, Knowledge-Based Systems, Expert Systems with Applications, ACM TKDD, FAccT 2027 and WWW 2027 · **Committee member**, IEEE-USA AI and IP Ad Hoc Committee (appointed Dec 2026)
+**Co-inventor**, [U.S. Patent No. 12,810,299](https://eureka.patsnap.com/patent/US12810299B2) (granted Nov 24, 2026) · **51 peer reviews** for IEEE Access, Pattern Recognition, Knowledge-Based Systems, Expert Systems with Applications, ACM TKDD, FAccT 2027 and WWW 2027 · **Committee member**, IEEE-USA AI and IP Ad Hoc Committee (appointed Dec 2026)
 
 ## Start here
 
@@ -37,7 +37,7 @@ New here? [START-HERE.md](START-HERE.md) maps every repo to that question.
 
 - **Accepted:** A Synthetic Evaluation of Layer-2 Alert Combination for Fraud-Attack Episodes, IEEE Access, [DOI](https://doi.org/10.1109/ACCESS.2026.3764188) · Feature Contracts, IEEE CCWC 2027 · Correspondence in JAMIA and in Frontiers of Computer Science
 - **Preprints:** Selection-Aware Certification of Client-Constrained Fraud Rule Portfolios Under Synthetic Distribution Shift (with Yu Zeng), arXiv:2611.18687 · Automation Is Not Intent (AgentRisk), [Zenodo](https://doi.org/10.5281/zenodo.23477625) · fraud-eval, [Zenodo](https://doi.org/10.5281/zenodo.23695132)
-- **Under review:** SN Computer Science, Engineering Applications of AI, Computers & Security
+- **Under review:** SN Computer Science, Engineering Applications of AI
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=wt7gBXEAAAAJ).
 
