@@ -1,3 +1,5 @@
+**Try it:** [Play MandateBreaker](https://huggingface.co/spaces/RishabhPande/mandatebreaker) · [Check your leaderboard gap with agentstats](https://github.com/RishabhPande/agentstats)
+
 <img src="assets/banner.svg" width="100%" alt="Rishabh Pande: fraud, identity and KYC data science. Testing how fraud models and AI agents fail, in the open."/>
 
 I lead data science for fraud, identity and KYC. This GitHub is where I test, in public, how fraud models and AI agents fail, and publish the benchmarks and tools that come out of it.
